@@ -1,0 +1,12 @@
+pre_compressor
+decompressor
+compressor
+*.o
+*.a
+*.dylib
+*.so
+build/
+.vscode/
+.idea/
+*.swp
+*~
